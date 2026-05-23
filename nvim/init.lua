@@ -1,16 +1,15 @@
 require("options")
 require("mappings")
 require("autocmds")
-require("config.lsp")
-require("config.lazy")
 
-vim.lsp.log.set_level(vim.log.levels.OFF)
--- vim.lsp.log.set_level(vim.log.levels.DEBUG)
-vim.cmd.colorscheme "catppuccin"
+require("plugins.catppuccin")
+require("plugins.oil")
+require("plugins.treesitter")
+require("plugins.mini")
+require("plugins.fzflua")
+require("plugins.gitsigns")
+require("plugins.whichkey")
 
--- vim.cmd.colorscheme "ayu-dark"
+-- setup LSP 
+require("lsp")
 
--- ~/.config/nvim/        <- Config files (init.lua)
--- ~/.local/share/nvim/   <- Installed plugins (lazy.nvim, packer, etc)
--- ~/.local/state/nvim/   <- Logs, swap, session
--- ~/.cache/nvim/         <- Cache files

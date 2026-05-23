@@ -1,6 +1,3 @@
-return {
-    "stevearc/oil.nvim",
-    config = function ()
-        require('oil').setup({})        
-    end
-}
+
+vim.pack.add { 'https://github.com/stevearc/oil.nvim' }
+require('oil').setup({})
