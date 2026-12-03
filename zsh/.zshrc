@@ -66,8 +66,7 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
 
-# Add RVM to PATH for scripting. Make sure this is the last PATH variable change.
-export PATH="$HOME/.rvm/bin:$PATH"
+export PATH="/Users/sean7218/.rbenv/versions/3.4.1/bin:$PATH"
 export PATH="$HOME/.local/bin:$PATH" # where zoxide executable lives
 # export PATH="$HOME/.cargo/bin:$PATH" # for cargo
 export PATH="$HOME/.gem/bin:$PATH" # for cocoapods
@@ -78,8 +77,9 @@ export SOURCEKIT_LOGGING=3
 # export SOURCEKIT_TOOLCHAIN_PATH="/Users/sean7218/Library/Developer/Toolchains/swift-6.1-RELEASE.xctoolchain"
 # export SOURCEKIT_TOOLCHAIN_PATH="/Users/sean7218/Library/Developer/Toolchains/swift-6.0.2-RELEASE.xctoolchain"
 export SOURCEKIT_TOOLCHAIN_PATH="/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain"
-export PATH="/Users/sean7218/.swiftly/bin:$PATH"
+# export PATH="/Users/sean7218/.swiftly/bin:$PATH"
 
+# export PATH="/Users/sean7218/swift-project/build/Ninja-RelWithDebInfoAssert/llvm-macosx-arm64/bin:$PATH"
 function ripgrep {
 rg --color=always --line-number --no-heading --smart-case "" \
 |  fzf --ansi \
@@ -88,3 +88,11 @@ rg --color=always --line-number --no-heading --smart-case "" \
        --preview-window '~4,+{2}+4/3,<80(up)'
 }
 
+# custom imports
+export PATH="/Users/sean7218/index-import/build:$PATH"
+# export PATH="/Users/sean7218/swift-project/build/Ninja-RelWithDebInfoAssert/llvm-macosx-arm64/bin:$PATH"
+alias swiftsourceinfo="/Users/sean7218/source-info-import"
+
+# opencode
+export PATH=/Users/sean7218/.opencode/bin:$PATH
+export PATH=/Users/sean7218/.config/nvim/bin:$PATH
